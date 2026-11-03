@@ -14,8 +14,8 @@ The part I enjoy most is the gap between "it works" and "it is fast": tracing wh
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Momentum](https://github.com/harsh-909/Momentum) | Daily goals and habit tracker that compares planned time with time actually spent. Multi-user auth, tests, CI, free-tier deploy. | React 19, TypeScript, Tailwind, FastAPI, Postgres |
-| E-commerce backend | Microservice architecture, one service per domain: [user service](https://github.com/harsh-909/ecom-userService) and [product service](https://github.com/harsh-909/ecom-productService). | Java, Spring Boot, JPA |
+| [Momentum](https://github.com/hchauhandev/Momentum) | Daily goals and habit tracker that compares planned time with time actually spent. Multi-user auth, tests, CI, free-tier deploy. | React 19, TypeScript, Tailwind, FastAPI, Postgres |
+| E-commerce backend | Microservice architecture, one service per domain: [user service](https://github.com/hchauhandev/ecom-userService) and [product service](https://github.com/hchauhandev/ecom-productService). | Java, Spring Boot, JPA |
 
 <details>
 <summary>Older work and practice repos</summary>
