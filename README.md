@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://hchauhan.me/myPortfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-hchauhan.me-0f172a?style=flat-square"></a>
-  <a href="https://www.linkedin.com/in/harsh-chauhan-2b7ab619b/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square"></a>
+  <a href="https://www.linkedin.com/in/harshschauhan/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square"></a>
   <a href="https://leetcode.com/u/Harsh-541/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-Harsh--541-FFA116?style=flat-square&logo=leetcode&logoColor=black"></a>
 </p>
 
